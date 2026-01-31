@@ -1,0 +1,9 @@
+Ein Python-Tool, das Fußball-Daten (Ligen, Tabellen) von der football-data.org API abruft und lokal als JSON cacht.
+
+## Installation
+
+1.  Repository klonen.
+2.  `pip install -r requirements.txt` ausführen.
+3.  `config_example.py` in `config.py` umbenennen.
+4.  Eigenen API-Key in `config.py` eintragen.
+5.  `python main.py` starten.
